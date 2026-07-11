@@ -37,7 +37,7 @@ export const skills = {
     "Render",
     "AWS",
     "AWS S3",
-    "Docker",
+    "Docker Basics",
     "CI/CD",
     "GitHub Actions"
   ]
