@@ -59,7 +59,15 @@ export const projects = [
            "Timezone-based session scheduling",
             "Booking and appointment management",
              "Notification management",
-              "Scalable repository architecture", ],
+              "Scalable repository architecture",
+             "SEO-friendly page titles and meta descriptions for expert and category pages",
+  "Clean, descriptive URLs for expert profiles and categories",
+  "Open Graph and Twitter card tags for link sharing",
+  "XML sitemap and robots.txt for search engine crawling",
+  "Structured data (JSON-LD) for expert profiles",
+  "Mobile-first responsive layout with optimized, lazy-loaded images",
+  "Page speed optimization with code splitting and compressed assets",
+  "Google Analytics and Google Search Console integration", ],
 
     technologies: [
       "Next.js",
