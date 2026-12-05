@@ -82,11 +82,11 @@ export default function Contact() {
               </a>
 
               <a
-                href="tel:+919846795505"
+                href="tel:+971564971342"
                 className="flex items-center gap-3 text-slate-300 transition hover:text-primary"
               >
                 <Phone size={20} />
-                +91 98467 95505
+                +971 564971342
               </a>
 
               <a
